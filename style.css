@@ -1,0 +1,30 @@
+.gallery-section {
+    padding:60px 6%; 
+    text-align:center;   
+}
+.gallery-section h2 {
+    font-size:40px;
+    color:peachpuff;
+    margin-bottom:10px;
+}
+.gallery-section p {
+    font-size:60px;
+    color:blueviolet;
+    margin-bottom:35px;
+}
+.Image-Gallery {
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:18px;
+}
+.Image-Gallery img {
+    width: 150px;
+    height: 200px;
+    object-fit:cover;
+    border-radius: 12px;
+    cursor: pointer;
+    transition:transform 0.35s ease, box-shadow 0.35s ease;
+}
+.Image-Gallery img:hover {
+    transform:scale(1.5);
+}
